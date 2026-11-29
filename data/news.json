@@ -1,122 +1,144 @@
 {
-  "updatedAt": "2026-11-29T05:54:18.866Z",
-  "headline": "신포항 새마을금고 , 김장김치 1500포기로 전한 이웃사랑 실천 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-11-29T15:10:45.555Z",
+  "headline": "남울산 새마을금고 , 사랑의 김장 나눔 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
       {
-        "title": "신포항 새마을금고 , 김장김치 1500포기로 전한 이웃사랑 실천",
-        "link": "https://www.kbsm.net/news/view.php?idx=543669",
+        "title": "남울산 새마을금고 , 사랑의 김장 나눔",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073846",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 28 Nov 2026 18:22:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "울산신보 단일금고에 BNK경남 은행 선정",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073861",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "진주 성북동 제일 새마을금고 라면 150박스 기탁",
+        "link": "http://www.gndomin.com/news/articleView.html?idxno=498691",
+        "source": "네이버뉴스",
+        "pubDate": "Sun, 29 Nov 2026 17:51:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "美, 관세 25% 카드 유지…韓 대미투자 이행 압박",
-        "link": "https://n.news.naver.com/mnews/article/029/0003061716?sid=101",
+        "title": "농협 상호 금융 , '농심천심예적금' 출시 기념 이벤트... 오는 12월 4일까지...",
+        "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102481",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:50:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:08:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "농협금융 , 치매 고객 돌봄 사업 내년부터 계열사 전반 확대",
-        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567358",
+        "title": "BNK경남 은행 ' 금융 회사 지역재투자 평가' 최우수",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073890",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:40:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "농협 은행, 대체투자사 EQT 초청해 AI 투자 기준 포럼 개최",
-        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567355",
+        "title": "은행 해외사업, 현지 맞춤형 전략으로 경쟁력 확대",
+        "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94060",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:38:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:02:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "농협 은행, AI 중심 업무 재설계 담은 2027년 경영전략 수립",
-        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567354",
+        "title": "중국 자무쓰시, 위성 활용 농업보험 디지털화 추진",
+        "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94061",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:38:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:02:00 +0900",
+        "summary": "타 금융권의 채널 전략 변화를 비교해서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "NH 농협금융 , 치매 고객 자산보호 강화…내년 안심돌봄 서비스 확대",
+        "link": "https://www.businessplus.kr/news/articleView.html?idxno=120675",
+        "source": "네이버뉴스",
+        "pubDate": "Sun, 29 Nov 2026 23:06:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "조폐공사, 농협 포인트를 지역화폐로",
-        "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196176",
+        "title": "NH 농협 은행, 내년 AI 중심으로 업무 재편…초개인화 금융 확대",
+        "link": "https://www.businessplus.kr/news/articleView.html?idxno=120674",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:36:00 +0900",
+        "pubDate": "Sun, 29 Nov 2026 23:06:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "강태영 NH 농협 은행장 \"AI 활용 확대·올원뱅크 강화\"",
-        "link": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51000",
+        "title": "NH 농협금융 , 치매 안심돌봄 확대…이상거래 땐 가족에 알림",
+        "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55310",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:32:00 +0900",
+        "pubDate": "Sun, 29 Nov 2026 22:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "NH 농협 은행, 2027년 경영전략 비전 초지능·초 금융 ·초격차 제시",
-        "link": "http://www.srtimes.kr/news/articleView.html?idxno=218922",
+        "title": "NH 농협 은행 광주본부, 고3 학생 100여 명 대상... '맞춤형 금융 교육' 실...",
+        "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=516776",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:30:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "NH 농협 은행, 2027년 경영전략 수립 … AI 중심 업무· 금융 혁신 속도",
-        "link": "https://biz.newdaily.co.kr/site/data/html/2026/11/29/2026112950092.html",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:26:00 +0900",
+        "pubDate": "Sun, 29 Nov 2026 22:28:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "금융 당국, 10년 고정금리 주담대 활성화 나선다",
-        "link": "https://www.namdonews.com/news/articleView.html?idxno=930722",
+        "title": "금(금값, 금시세), 고금리·중동 리스크 속 향방은?",
+        "link": "https://www.cbci.co.kr/news/articleView.html?idxno=631545",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:52:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:06:00 +0900",
         "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "고금리에도 멈추지 않는 '빚'…가계대출 고공행진",
-        "link": "https://www.namdonews.com/news/articleView.html?idxno=930723",
+        "title": "울산 3분기 금융기관 여·수신 동반 증가",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073887",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:50:00 +0900",
-        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
-        "term": null
-      },
-      {
-        "title": "中서 수출 금지 AI 칩과 서버 발견…복귀한 젠슨 황 또 ‘시험대’",
-        "link": "https://n.news.naver.com/mnews/article/023/0004012342?sid=105",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:49:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
         "summary": "",
-        "term": null
+        "term": {
+          "word": "Deposit Beta",
+          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+        }
       },
       {
-        "title": "금리 오르는데 가계빚은 더 늘어",
-        "link": "https://n.news.naver.com/mnews/article/421/0009316083?sid=101",
+        "title": "울산 3분기 금융 기관 여·수신 동반 증가",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073887",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:46:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "Deposit Beta",
+          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+        }
+      },
+      {
+        "title": "네달만에 기준 금리 0.75% 껑충…주담대 평균 금리 5% 이자상환 부담",
+        "link": "https://n.news.naver.com/mnews/article/087/0001234211?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 30 Nov 2026 00:02:00 +0900",
         "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "변동금리에 쏠린 주담대… 금융 위, '10년 고정금리' 늘리나",
-        "link": "https://n.news.naver.com/mnews/article/629/0000556538?sid=101",
+        "title": "울산 대기업 3분기 대출 2934억 증가…9분기 만에 최대",
+        "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071152",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 14:42:00 +0900",
-        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "pubDate": "Sun, 29 Nov 2026 16:50:00 +0900",
+        "summary": "",
         "term": null
       }
     ]
