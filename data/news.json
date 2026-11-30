@@ -1,74 +1,79 @@
 {
-  "updatedAt": "2026-11-29T23:44:16.706Z",
-  "headline": "남울산 새마을금고 , 사랑의 김장 나눔 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-11-30T06:33:02.825Z",
+  "headline": "산청 새마을금고 , 향토장학금 1000만원 기탁 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
       {
-        "title": "남울산 새마을금고 , 사랑의 김장 나눔",
-        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073846",
+        "title": "산청 새마을금고 , 향토장학금 1000만원 기탁",
+        "link": "https://www.newsgn.com/news/articleView.html?idxno=588879",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 12:18:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "진주 성북동 제일 새마을금고 라면 150박스 기탁",
-        "link": "http://www.gndomin.com/news/articleView.html?idxno=498691",
+        "title": "부산 새마을금고 , 취약계층·장애인 가구에 \"김장김치 8t 나눔\"",
+        "link": "https://n.news.naver.com/mnews/article/014/0005611609?sid=102",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 17:51:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 11:57:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "당국, 공정성·투명성 강화 주문 속...4대 시증은행, 차기 행장 '슈퍼위...",
-        "link": "https://hbnpress.com/news/view/1065569714182438",
+        "title": "신한 은행 , 병·의원 의료기기 구매자금 최대 5억 대출",
+        "link": "https://www.ziksir.com/news/articleView.html?idxno=155191",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:42:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "당국, 공정성·투명성 강화 주문 속...4대 시증 은행 , 차기 행장 '슈퍼위...",
-        "link": "https://hbnpress.com/news/view/1065569714182438",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:42:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "3분기 은행 자본건전성 개선…17개사 중 14곳 보통주자본비율 상승",
-        "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=303859",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:40:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "CET1",
-          "meaning": "손실흡수력을 보여주는 대표적인 자본적정성 지표"
-        }
-      },
-      {
-        "title": "은행 권 주담대 금리 연 5% 육박…중기대출과 역전 폭 역대 최대",
-        "link": "https://n.news.naver.com/mnews/article/030/0003491098?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:39:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
         "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "10조 원 증시 방어 카드…몸집 커진 코스피엔 '글쎄'",
-        "link": "https://n.news.naver.com/mnews/article/448/0000654176?sid=101",
+        "title": "KB국민 은행 , 대학생 해외봉사단 36명 선발...아시아 4개국서 활동",
+        "link": "https://www.joongangenews.com/news/articleView.html?idxno=567585",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:38:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "은행 자본건전성 개선…3분기 보통주자본비율 13.87%",
-        "link": "https://www.econovill.com/news/articleView.html?idxno=758812",
+        "title": "청년 이자 깎는 신한저축 은행 , AI 코딩 애큐온, 연탄 나른 더케이 [저축...",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2025140",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:36:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "삼성증권, 운용 규모 확대 기반 마련…8개월 만에 CP 발행한도 3조 추가...",
+        "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732432",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 30 Nov 2026 15:32:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "농협 은행, 은행권 최초 기업뱅킹 'AI 에이전트' 도입",
+        "link": "https://daily.hankooki.com/news/articleView.html?idxno=1430444",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 30 Nov 2026 15:30:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "전국 농협 조합장 \" 농협 본사 지방이전 대상서 제외하라\" 성명 발표",
+        "link": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103108",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 30 Nov 2026 15:30:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "국내은행 자본비율 13.87%로 상승…환율 하락에 건전성 개선",
+        "link": "https://n.news.naver.com/mnews/article/138/0002250364?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 30 Nov 2026 15:27:00 +0900",
         "summary": "",
         "term": {
           "word": "CET1",
@@ -76,54 +81,29 @@
         }
       },
       {
-        "title": "은행권 보통주자본비율 13.87%…5대 지주 우리·KB·신한 순",
-        "link": "http://www.press9.kr/news/articleView.html?idxno=87202",
+        "title": "NH 농협금융 , 전남광주통합특별시 'NH금융허브' 출범",
+        "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328037",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:36:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "CET1",
-          "meaning": "손실흡수력을 보여주는 대표적인 자본적정성 지표"
-        }
-      },
-      {
-        "title": "농협 , K-라이스페스타 개막...농심천심예적금 이벤트 연장... 농협 본사 ...",
-        "link": "http://www.wsobi.com/news/articleView.html?idxno=322786",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:30:00 +0900",
+        "pubDate": "Mon, 30 Nov 2026 15:26:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "자본비율 꼴찌서 1위로 올라선 임종룡…우리 금융 , 주주환원 50% 시대 열...",
-        "link": "https://www.peoplewatch.co.kr/article/view/ppw202611300001",
+        "title": "[기획] 중·저신용자 갈 곳 잃었다…고금리·2금융권 '풍선효과'",
+        "link": "https://www.m-i.kr/news/articleView.html?idxno=2024901",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 08:36:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "CET1",
-          "meaning": "손실흡수력을 보여주는 대표적인 자본적정성 지표"
-        }
+        "pubDate": "Mon, 30 Nov 2026 14:32:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "term": null
       },
       {
-        "title": "울산 3분기 금융기관 여·수신 동반 증가",
-        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1073887",
+        "title": "국힘 \"與 '세제개편안' 졸속 날치기...부동산 증세, 가업상속공제 축소...",
+        "link": "https://n.news.naver.com/mnews/article/123/0002395094?sid=100",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 30 Nov 2026 00:04:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
-        }
-      },
-      {
-        "title": "울산 대기업 3분기 대출 2934억 증가…9분기 만에 최대",
-        "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071152",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 29 Nov 2026 16:50:00 +0900",
-        "summary": "",
+        "pubDate": "Mon, 30 Nov 2026 12:38:00 +0900",
+        "summary": "가계대출과 부동산 흐름을 함께 볼 때 참고할 만한 기사입니다.",
         "term": null
       }
     ]
