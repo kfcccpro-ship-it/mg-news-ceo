@@ -1,124 +1,181 @@
 {
-  "updatedAt": "2026-12-07T02:16:43.340Z",
-  "headline": "MG제주 새마을금고 , 대한적십자사에 특별성금 300만원 기탁 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-07T12:45:27.374Z",
+  "headline": "화정초, HD현대重 새마을금고 와 '독서 골든벨' 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
       {
-        "title": "MG제주 새마을금고 , 대한적십자사에 특별성금 300만원 기탁",
-        "link": "https://www.newsjeju.net/news/articleView.html?idxno=429426",
+        "title": "화정초, HD현대重 새마을금고 와 '독서 골든벨'",
+        "link": "http://www.ujeil.com/news/articleView.html?idxno=396536",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 10:56:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 21:10:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "MG홍주 새마을금고 ·초록코끼리, MG상생협력관 '보라매 이야기점’ 개관",
-        "link": "https://www.sentv.co.kr/article/view/sentv202612070055",
+        "title": "우암 새마을금고 김치 150KG 청주지체장애협에 기탁",
+        "link": "http://www.cctimes.kr/news/articleView.html?idxno=941076",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 10:20:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 19:18:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "우리요양병원, 울산중부 새마을금고 과 의료서비스 제공 업무협약",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074544",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 19:08:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "농협 중앙회, 미래농업 이끌 청년농업인 30명 선정",
+        "link": "https://www.fntimes.com/html/view.php?ud=202612071902133816dd55077bc2_18",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 19:04:00 +0900",
+        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "예천 용궁 새마을금고 임직원 가족들, 고향사랑기부금 200만원 기탁",
+        "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093373",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 17:26:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "새마을금고 부실 정리 속도 냈지만 취약 금고 늘어, 김인 수익성 회복 ...",
+        "link": "https://www.businesspost.co.kr/BP?command=article_view&num=453879",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 17:22:00 +0900",
+        "summary": "새마을금고 건전성 관리 흐름과 연결해 볼 수 있는 기사입니다.",
+        "term": {
+          "word": "Delinquency",
+          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
+        }
+      },
+      {
+        "title": "대구 서대구 새마을금고 , 종합평가 1등급 달성·우수한 경영성과",
+        "link": "https://www.dkilbo.com/news/articleView.html?idxno=563539",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 17:20:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "서대구 새마을금고 , 도개 새마을금고 와 도·농 상생 협약 체결",
+        "link": "https://www.dkilbo.com/news/articleView.html?idxno=563559",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 17:20:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "[단독] 신한 은행 , 우즈벡 법인 설립 초읽기⋯내년 1분기 본인가 신청",
-        "link": "https://n.news.naver.com/mnews/article/031/0001081683?sid=101",
+        "title": "경남, 경남·부산 은행 합병 검토 반발 \"BNK 금융 , 독립경영 약속 지켜야\"",
+        "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588428",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:15:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 21:42:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "산업 은행 해킹에 금융 정보 무더기 노출…주민번호·계좌정보까지 유출",
-        "link": "https://www.jemin.com/news/articleView.html?idxno=850583",
+        "title": "사천 사남 농협 , 전국 농·축협 사회공헌 분야 최우수 선정",
+        "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600473",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 21:38:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "신한카드, 애플페이 출시 앞두고 진행하던 운영 테스트 중단",
-        "link": "https://www.meconomynews.com/news/articleView.html?idxno=204563",
+        "title": "BNK경남·부산 은행 투뱅크 유지해야",
+        "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600388",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 21:38:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "피카소 사진부터 리투아니아 VR까지…하나 은행 , 삼성동서 아트페어 진행",
-        "link": "https://sports.hankooki.com/news/articleView.html?idxno=6944869",
+        "title": "은행 달력 '오픈런'에 '달력 원정'까지‥\"올해도 품귀\"",
+        "link": "https://n.news.naver.com/mnews/article/214/0001540538?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 20:22:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "LCR",
+          "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
+        }
+      },
+      {
+        "title": "[경인 Pick] ‘걸어두면 돈 된다’ 오픈런… 은행 달력 ‘귀한 몸’",
+        "link": "https://www.kyeongin.com/article/1776179",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 20:20:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "LCR",
+          "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
+        }
+      },
+      {
+        "title": "606만 부 찍었는데 은행달력 품귀…오픈런에 중고거래도",
+        "link": "https://n.news.naver.com/mnews/article/658/0000163310?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 19:20:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "LCR",
+          "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
+        }
+      },
+      {
+        "title": "농협 경제지주, 현장 중심 AI 혁신 본격화…업무 효율 높인다",
+        "link": "https://www.fntimes.com/html/view.php?ud=20261207185908463dd55077bc2_18",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 19:02:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[ 금융 계 동향] 신한 은행 ·대신증권·한국투자증권",
-        "link": "http://www.iminju.net/news/articleView.html?idxno=173688",
+        "title": "[심층] '증시 구원투수' 증안펀드, 증권사 연말 곳간도 채울까",
+        "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821112",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "우리 은행 , 전자서명 '우리WON인증서' 인터넷진흥원장 표창",
-        "link": "https://n.news.naver.com/mnews/article/003/0014367331?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "하나 은행 , 20여 개국 주한 대사관과 'EAF 26/27' 열어",
-        "link": "http://www.bizwnews.com/news/articleView.html?idxno=154290",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "4대 은행 14조 불완전판매, 임원 제재는'0명'⋯국민銀 차장은 41번 골프...",
-        "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602798",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:10:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 19:00:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "“예금토큰부터 스테이블코인까지 한 번에”…LG CNS, 통합 플랫폼 공략",
-        "link": "https://www.decenter.kr/article/20123538?ref=naverdc",
+        "title": "고용 부진에도 금리 인상?...前 댈러스 연은 총재 \"0.25%p 더 올려야 한...",
+        "link": "http://coinreaders.com/276690",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:14:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
-        }
-      },
-      {
-        "title": "중소기업 운전자금 대출 11.7조 증가…변동금리 77% 육박",
-        "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83007",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:12:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 21:32:00 +0900",
         "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "중기대출 변동금리 비중 76.7%···이자 부담 커지나",
-        "link": "https://www.smartbizn.com/news/articleView.html?idxno=161684",
+        "title": "금리 인상기 中企 대출 이자 부담 ‘비상’",
+        "link": "https://n.news.naver.com/mnews/article/022/0004181227?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:06:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 20:05:00 +0900",
         "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "연말 '대출 셧다운' 피했지만…빡빡한 주담대 문턱에 고금리까지 '이중...",
-        "link": "https://n.news.naver.com/mnews/article/003/0014367286?sid=101",
+        "title": "[패트롤] 경기도-동두천시-양주시-의정부시-포천시",
+        "link": "https://www.ekn.kr/web/view.php?key=20261207020269911",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 07 Dec 2026 11:01:00 +0900",
+        "pubDate": "Mon, 07 Dec 2026 20:02:00 +0900",
+        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
+        "term": null
+      },
+      {
+        "title": "중기 대출 10건 중 8건 '변동금리'…금리 인상기에 이자 부담 '껑충'",
+        "link": "https://www.gokorea.kr/news/articleView.html?idxno=888463",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 07 Dec 2026 19:14:00 +0900",
         "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       }
