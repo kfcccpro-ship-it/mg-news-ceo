@@ -1,142 +1,113 @@
 {
-  "updatedAt": "2026-12-08T03:59:45.858Z",
-  "headline": "한밭 새마을금고 , 대전 서구 취약계층 지원 성금 기탁 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-08T17:44:30.089Z",
+  "headline": "일산 새마을금고 '무상급식 지원' 50만원 상당 쌀 후원 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
       {
-        "title": "한밭 새마을금고 , 대전 서구 취약계층 지원 성금 기탁",
-        "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925534",
+        "title": "일산 새마을금고 '무상급식 지원' 50만원 상당 쌀 후원",
+        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074704",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:48:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 00:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "새마을금고 올해 51곳 합병…내년도 구조조정 고삐",
-        "link": "https://n.news.naver.com/mnews/article/016/0002734046?sid=101",
+        "title": "농협 중앙회, 범 농협 CISO 대상 내부통제 점검",
+        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502291",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:44:00 +0900",
-        "summary": "",
+        "pubDate": "Tue, 08 Dec 2026 22:37:00 +0900",
+        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
         "term": null
       },
       {
-        "title": "한밭 새마을금고 , 대전 서구 취약계층 위해 1000만원 기탁",
-        "link": "http://www.dtnews24.com/news/articleView.html?idxno=818154",
+        "title": "[포토] 청송군에 성금 1,000만원 기탁한 영양청송 새마을금고 …이웃 지원",
+        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776312",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:32:00 +0900",
+        "pubDate": "Tue, 08 Dec 2026 22:34:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "우리 은행 , 통합 AI 거버넌스 구축… 금융 소비자 보호 강화",
-        "link": "https://www.job-post.co.kr/news/articleView.html?idxno=243722",
+        "title": "NH 농협 캐피탈, 영등포구청장상 수상… 임직원 2명도 구의회의장상",
+        "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102689",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:58:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 02:08:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "창원시, 경남 은행 과 부산 은행 합병 우려 '1지주 2 은행 체제 유지' 해야",
-        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3775605",
+        "title": "NH 농협 캐피탈 장종환 대표, \"인도 현장경영 통해 글로벌 파트너십 강화...",
+        "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102687",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:54:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 01:46:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "우리투자증권, 강남권 자산관리 영업망 확대…GS타워에 특화점포",
-        "link": "https://n.news.naver.com/mnews/article/009/0005774866?sid=101",
+        "title": "[N2 기획ㅣ천운 농협 실익경영 ①] 천운 농협 김준호 조합장, 유동성비율...",
+        "link": "https://www.news2day.co.kr/article/20261209500018",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:50:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 01:16:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "LCR",
+          "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
+        }
+      },
+      {
+        "title": "[오늘의 경제뉴스] 이 대통령, 금융 권 '참호 구축' 막겠다는데… 농협 금...",
+        "link": "https://www.newsverse.kr/news/articleView.html?idxno=12182",
+        "source": "네이버뉴스",
+        "pubDate": "Wed, 09 Dec 2026 01:16:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "증권사, '순익 감소' 속 증안펀드 절반 분담론…부담 가중되나",
-        "link": "https://www.fetv.co.kr/news/articleView.html?idxno=314993",
+        "title": "[오늘의 경제뉴스] 이 대통령, 금융 권 '참호 구축' 막겠다는데…농협금...",
+        "link": "https://www.newsverse.kr/news/articleView.html?idxno=12182",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:22:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 01:16:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[은행가] NH 농협 은행, '올원 연말 감사제' 진행 外",
-        "link": "https://www.slist.kr/news/articleView.html?idxno=788113",
+        "title": "SEC 암호화폐 수탁 규칙안에 은행 3단체 “현대화 찬성, 투자자 보호 훼...",
+        "link": "https://www.wikitree.co.kr/articles/1181539",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:00:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 01:10:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "5대 은행, 홍콩 ELS 과징금 3441억원…임원 제재 '0명'",
-        "link": "http://www.press9.kr/news/articleView.html?idxno=87852",
+        "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
+        "link": "https://www.techm.kr/news/articleView.html?idxno=158173",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:00:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 00:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "우리은행, 고유가에 화물차주 금융 지원…차량 구매·주유비 부담 완화",
-        "link": "http://www.srtimes.kr/news/articleView.html?idxno=219751",
+        "title": "하나 은행 , 경기도경제과학진흥원과 퇴직연금 지원 맞손...11월 '퇴직연금...",
+        "link": "https://www.thebigdata.co.kr/view.php?ud=202612090006015653d0a8833aad_23",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:54:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "NH 농협 은행, 연말 맞아 고객 감사 이벤트 '올원 연말 감사제' 실시",
-        "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=6455",
-        "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:44:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 00:36:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "대구·경북 제조업·수출 동반 반등에도 내수는 ‘찬바람’…고용·건설...",
-        "link": "https://www.kukinews.com/article/view/kuk202612080076",
+        "title": "신현송 한은총재 \"K자형 경제 뚜렷…물가 2% 수렴 확신까지 긴축\"",
+        "link": "https://www.tfmedia.co.kr/news/article.html?no=209588",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:58:00 +0900",
-        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
-        "term": null
-      },
-      {
-        "title": "KDI \"韓 경제, AI 인프라 투자 중심 경기 확장 지속\"",
-        "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=905934",
-        "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:58:00 +0900",
-        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
-        "term": null
-      },
-      {
-        "title": "\"기업협업·정책자금연계 지속확대\" 케이뱅크, 개인사업자 보증서대출 ...",
-        "link": "https://www.catchnews.kr/news/articleView.html?idxno=131365",
-        "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 12:52:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "예금자보호 1억원 시대…파킹통장·CMA, 내 돈은 어디까지 보호될까",
-        "link": "https://www.cbci.co.kr/news/articleView.html?idxno=634309",
-        "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:56:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 01:42:00 +0900",
         "summary": "",
         "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+          "word": "Terminal Rate",
+          "meaning": "기준금리 인상 사이클의 최종 수준에 대한 시장 기대"
         }
-      },
-      {
-        "title": "'사업자대출로 집 사면 10년 대출 제한'…영문 약정서엔 반년째 누락",
-        "link": "https://n.news.naver.com/mnews/article/374/0000548205?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 11:52:00 +0900",
-        "summary": "",
-        "term": null
       }
     ]
   }
