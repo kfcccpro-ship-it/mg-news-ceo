@@ -1,114 +1,110 @@
 {
-  "updatedAt": "2026-12-08T17:44:30.089Z",
-  "headline": "일산 새마을금고 '무상급식 지원' 50만원 상당 쌀 후원 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-09T03:18:00.355Z",
+  "headline": "청송군, 영양청송 새마을금고 …1000만 원 성금으로 지역사회 온정 전파 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
       {
-        "title": "일산 새마을금고 '무상급식 지원' 50만원 상당 쌀 후원",
-        "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074704",
+        "title": "청송군, 영양청송 새마을금고 …1000만 원 성금으로 지역사회 온정 전파",
+        "link": "https://www.viva100.com/article/20261209500552",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 00:04:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 11:54:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "농협 중앙회, 범 농협 CISO 대상 내부통제 점검",
-        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502291",
+        "title": "제주 우박 피해현장 찾은 강호동 농협 중앙회장…\"농가 소득안정에 역량...",
+        "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89082",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 22:37:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 11:38:00 +0900",
         "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
         "term": null
       },
       {
-        "title": "[포토] 청송군에 성금 1,000만원 기탁한 영양청송 새마을금고 …이웃 지원",
-        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3776312",
+        "title": "영양청송 새마을금고 , 청송 이웃돕기 성금 1000만원 기탁",
+        "link": "https://www.kbmaeil.com/article/20261209500215",
         "source": "네이버뉴스",
-        "pubDate": "Tue, 08 Dec 2026 22:34:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 11:06:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "서홍 새마을금고 봉사단, 김치 350kg 서홍동에 기탁",
+        "link": "https://www.newsjeju.net/news/articleView.html?idxno=429548",
+        "source": "네이버뉴스",
+        "pubDate": "Wed, 09 Dec 2026 10:02:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "NH 농협 캐피탈, 영등포구청장상 수상… 임직원 2명도 구의회의장상",
-        "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102689",
+        "title": "우리 은행 , '통합 AI 거버넌스' 구축... 금융 AI 신뢰 강화",
+        "link": "http://www.newsbrite.net/news/articleView.html?idxno=202025",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 02:08:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 12:12:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "NH 농협 캐피탈 장종환 대표, \"인도 현장경영 통해 글로벌 파트너십 강화...",
-        "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=160&item=&no=102687",
+        "title": "박진 조흥저축 은행 대표, \"불법사 금융 예방에 앞장설 것\"",
+        "link": "http://www.bizwnews.com/news/articleView.html?idxno=154636",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 01:46:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 12:12:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[N2 기획ㅣ천운 농협 실익경영 ①] 천운 농협 김준호 조합장, 유동성비율...",
-        "link": "https://www.news2day.co.kr/article/20261209500018",
+        "title": "금융 권 잇단 정보유출…5대 은행, '양자내성암호' 전환 채비",
+        "link": "http://www.press9.kr/news/articleView.html?idxno=88011",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 01:16:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 12:06:00 +0900",
         "summary": "",
+        "term": null
+      },
+      {
+        "title": "금융 권 잇단 정보유출…5대 은행 , '양자내성암호' 전환 채비",
+        "link": "http://www.press9.kr/news/articleView.html?idxno=88011",
+        "source": "네이버뉴스",
+        "pubDate": "Wed, 09 Dec 2026 12:06:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "김성식 예보 사장 \"내년 예금보험료율 재산정… 금융 안전망 강화\"",
+        "link": "https://www.newspim.com/news/view/20261209000306",
+        "source": "네이버뉴스",
+        "pubDate": "Wed, 09 Dec 2026 12:06:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
         "term": {
-          "word": "LCR",
-          "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
+          "word": "Deposit Beta",
+          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
         }
       },
       {
-        "title": "[오늘의 경제뉴스] 이 대통령, 금융 권 '참호 구축' 막겠다는데… 농협 금...",
-        "link": "https://www.newsverse.kr/news/articleView.html?idxno=12182",
+        "title": "강원도, 농협 은행과 외국인 계절근로자 금융 지원 협력",
+        "link": "https://chmbc.co.kr/article/14177894",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 01:16:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 11:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[오늘의 경제뉴스] 이 대통령, 금융 권 '참호 구축' 막겠다는데…농협금...",
-        "link": "https://www.newsverse.kr/news/articleView.html?idxno=12182",
+        "title": "경북 농협 , 불법사 금융 피해 예방 '사람 살리는 금융 ' 캠페인 동참",
+        "link": "https://n.news.naver.com/mnews/article/088/0001044849?sid=102",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 01:16:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 11:48:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "SEC 암호화폐 수탁 규칙안에 은행 3단체 “현대화 찬성, 투자자 보호 훼...",
-        "link": "https://www.wikitree.co.kr/articles/1181539",
+        "title": "\"4대 은행 인선 끝, 농협 만 남았다\"…강태영 연임 여부 주목",
+        "link": "https://n.news.naver.com/mnews/article/629/0000559907?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 01:10:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "현대카드에 예탁결제원까지...구멍 난 금융 보안에 불안 가중",
-        "link": "https://www.techm.kr/news/articleView.html?idxno=158173",
-        "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 00:50:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "하나 은행 , 경기도경제과학진흥원과 퇴직연금 지원 맞손...11월 '퇴직연금...",
-        "link": "https://www.thebigdata.co.kr/view.php?ud=202612090006015653d0a8833aad_23",
-        "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 00:36:00 +0900",
+        "pubDate": "Wed, 09 Dec 2026 11:46:00 +0900",
         "summary": "",
         "term": null
       }
     ],
-    "macro": [
-      {
-        "title": "신현송 한은총재 \"K자형 경제 뚜렷…물가 2% 수렴 확신까지 긴축\"",
-        "link": "https://www.tfmedia.co.kr/news/article.html?no=209588",
-        "source": "네이버뉴스",
-        "pubDate": "Wed, 09 Dec 2026 01:42:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "Terminal Rate",
-          "meaning": "기준금리 인상 사이클의 최종 수준에 대한 시장 기대"
-        }
-      }
-    ]
+    "macro": []
   }
 }
