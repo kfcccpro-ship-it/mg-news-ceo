@@ -1,123 +1,108 @@
 {
-  "updatedAt": "2026-12-16T23:47:31.614Z",
-  "headline": "조숭곤 김제하나 새마을금고 이사장, 장학금 500만 원 기탁 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-17T04:51:00.751Z",
+  "headline": "사천 새마을금고 자원봉사단, 사천강 환경정화 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
       {
-        "title": "조숭곤 김제하나 새마을금고 이사장, 장학금 500만 원 기탁",
-        "link": "https://sjbnews.com/news/news.php?number=895539",
+        "title": "사천 새마을금고 자원봉사단, 사천강 환경정화",
+        "link": "https://www.newsgn.com/news/articleView.html?idxno=592783",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 16 Dec 2026 18:38:00 +0900",
+        "pubDate": "Thu, 17 Dec 2026 11:48:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "이천시, 지방보조금 전용계좌 취급 금융기관 확대…신협· 새마을금고 추...",
-        "link": "https://www.newstnt.com/news/articleView.html?idxno=734532",
+        "title": "대구으뜸 새마을금고 ·대구서구자원봉사센터 업무협약 체결",
+        "link": "https://www.yeongnam.com/web/view.php?key=20261217023297279",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 16 Dec 2026 18:08:00 +0900",
+        "pubDate": "Thu, 17 Dec 2026 10:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[위클리오늘] 농협중앙회, 에듀윌(12.16)",
-        "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805782",
+        "title": "[사천시 소식] NH농협 나눔캠페인 백미 기탁-사천 새마을금고 환경정화활...",
+        "link": "https://www.kpinews.kr/newsView/1065573252833862",
         "source": "네이버뉴스",
-        "pubDate": "Wed, 16 Dec 2026 17:44:00 +0900",
-        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
+        "pubDate": "Thu, 17 Dec 2026 10:43:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "[단독] “ 새마을금고 ·수협·신협 대출…HUG 보증보험 들어도 전세금 못...",
+        "link": "https://wemakenews.co.kr/news/view.php?no=27110",
+        "source": "네이버뉴스",
+        "pubDate": "Thu, 17 Dec 2026 10:08:00 +0900",
+        "summary": "새마을금고의 수신·여신 운영 흐름과 연결해서 볼 수 있는 기사입니다.",
         "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "은행 연체율 0.65%…10월 기준 10년 만에 최고",
-        "link": "https://www.sentv.co.kr/article/view/sentv202612170019",
+        "title": "실물카드 없이 스마트폰 하나로 해외결제·출금…BNK부산 은행 , GLN과 손...",
+        "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98029",
         "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:46:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "Delinquency",
-          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
-        }
-      },
-      {
-        "title": "현대차증권, 금리파생 20조 돌파... 681조 장외파생 중개업 추진",
-        "link": "http://www.lkp.news/news/articleView.html?idxno=87211",
-        "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:46:00 +0900",
-        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
-        "term": null
-      },
-      {
-        "title": "다올투자증권, 해킹 시도에 홈페이지 순차 복구… 금융 권 보안·위기 대...",
-        "link": "https://www.ppss.kr/news/articleView.html?idxno=327028",
-        "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:45:00 +0900",
+        "pubDate": "Thu, 17 Dec 2026 13:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "PF 부실 막으려다 지역 자금줄 죄나…지방은행·2금융권 규제 부담",
-        "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131720",
+        "title": "우리 은행 도 AI 해킹에 뚫렸다…개인정보 1만4천175건 유출",
+        "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97075",
         "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:44:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "Delinquency",
-          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
-        }
-      },
-      {
-        "title": "KB 금융 ·하나 금융 지금이 기회?... 은행 주 가를 핵심 변수 나왔다",
-        "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515052",
-        "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:44:00 +0900",
+        "pubDate": "Thu, 17 Dec 2026 13:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "중소기업 연체율 1% 돌파… 은행 권 대출 부실 다시 고개",
-        "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69702",
+        "title": "흔들리는 환율…KB국민 은행 , 2027년 전망 공유",
+        "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330402",
         "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:44:00 +0900",
-        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
-        "term": {
-          "word": "Delinquency",
-          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
-        }
-      },
-      {
-        "title": "은행 대출 연체율 10년 만에 최고...중소법인 1% 돌파",
-        "link": "https://www.youthdaily.co.kr/news/article.html?no=231318",
-        "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:44:00 +0900",
-        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
-        "term": {
-          "word": "Delinquency",
-          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
-        }
-      },
-      {
-        "title": "PF 부실 막으려다 지역 자금줄 죄나…지방 은행 ·2 금융 권 규제 부담",
-        "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131720",
-        "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:44:00 +0900",
+        "pubDate": "Thu, 17 Dec 2026 13:50:00 +0900",
         "summary": "",
-        "term": {
-          "word": "Delinquency",
-          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
-        }
+        "term": null
+      },
+      {
+        "title": "[속보] 우리 은행 외부 제휴서비스 해킹…개인정보 1만4천건 유출돼",
+        "link": "https://n.news.naver.com/mnews/article/079/0004221339?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Thu, 17 Dec 2026 13:49:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "NH 농협금융 , 보훈가족 쌀 꾸러미 나눔…보훈가족 500가구 전달",
+        "link": "https://n.news.naver.com/mnews/article/014/0005620826?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Thu, 17 Dec 2026 13:48:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "우리은행도 AI해킹 피해...개인정보 1.4만건 유출(종합)",
+        "link": "https://n.news.naver.com/mnews/article/014/0005620825?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Thu, 17 Dec 2026 13:48:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "우리 은행 , AI 해킹에 뚫렸다 … 개인정보 1만4175건 유출",
+        "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750215.html",
+        "source": "네이버뉴스",
+        "pubDate": "Thu, 17 Dec 2026 13:48:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "우리 은행 도 AI해킹 피해...개인정보 1.4만건 유출(종합)",
+        "link": "https://n.news.naver.com/mnews/article/014/0005620825?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Thu, 17 Dec 2026 13:48:00 +0900",
+        "summary": "",
+        "term": null
       }
     ],
     "macro": [
-      {
-        "title": "고신용자도 현금서비스 찾았다…금리상승시 현금서비스 이용액 1% 증가",
-        "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161338542310582",
-        "source": "네이버뉴스",
-        "pubDate": "Thu, 17 Dec 2026 08:40:00 +0900",
-        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
-        "term": null
-      },
       {
         "title": "[오늘의 주요일정]경기남부(12월17일 목요일)",
         "link": "https://n.news.naver.com/mnews/article/003/0014388392?sid=102",
@@ -125,17 +110,6 @@
         "pubDate": "Thu, 17 Dec 2026 05:00:00 +0900",
         "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
         "term": null
-      },
-      {
-        "title": "금융사 부동산 PF 대출 축소가 부메랑으로…시장 연쇄 부실 확대 우려",
-        "link": "https://www.thepublic.kr/news/articleView.html?idxno=331875",
-        "source": "네이버뉴스",
-        "pubDate": "Wed, 16 Dec 2026 18:40:00 +0900",
-        "summary": "가계대출과 부동산 흐름을 함께 볼 때 참고할 만한 기사입니다.",
-        "term": {
-          "word": "Delinquency",
-          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
-        }
       }
     ]
   }
