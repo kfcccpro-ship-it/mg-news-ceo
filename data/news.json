@@ -1,8 +1,64 @@
 {
-  "updatedAt": "2026-12-18T09:11:49.513Z",
-  "headline": "[오늘 뭐했니?] 새마을금고 중앙회 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-18T17:26:45.692Z",
+  "headline": "MG신용정보, 과기정통부 공인전자문서센터 지정… 금고 문서 서비스 추진 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
+      {
+        "title": "MG신용정보, 과기정통부 공인전자문서센터 지정… 금고 문서 서비스 추진",
+        "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118095",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 00:40:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "BNK 금융 , 김태한 경남은행장 재신임…통합 논의 속 지역금고 수성 과제",
+        "link": "https://sateconomy.co.kr/news/view/1065623621028848",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 18 Dec 2026 23:46:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "대전서부 새마을금고 , 보이스피싱 피해 두 차례 예방",
+        "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200440",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 18 Dec 2026 23:04:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "자본금 1천만 원 신생 법인에 13억 원 대출…영일 새마을금고 감사 이해...",
+        "link": "http://www.breaknews.com/1261813",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 18 Dec 2026 20:02:00 +0900",
+        "summary": "새마을금고의 수신·여신 운영 흐름과 연결해서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "MG신용정보, 공인전자문서센터 지정받아… 새마을금고 디지털 전환 속도",
+        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216845",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 18 Dec 2026 19:42:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "MG신용정보, 새마을금고 종이문서 보관 부담 낮춘다…전자화 추진",
+        "link": "http://www.sisacast.kr/news/articleView.html?idxno=103405",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 18 Dec 2026 18:20:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "천안시복지재단, 천안서부 새마을금고 ·천안측량협회서 후원금 총 1,400만...",
+        "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520667",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 18 Dec 2026 18:16:00 +0900",
+        "summary": "",
+        "term": null
+      },
       {
         "title": "[오늘 뭐했니?] 새마을금고 중앙회",
         "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47315",
@@ -10,125 +66,101 @@
         "pubDate": "Fri, 18 Dec 2026 17:38:00 +0900",
         "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
         "term": null
-      },
-      {
-        "title": "MG신용정보 과기정통부 '공인전자문서센터' 지정, 전국 새마을금고 에 서...",
-        "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454868",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:36:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "MG신용정보, 과기정통부 공인전자문서센터 지정… 새마을금고 디지털 전...",
-        "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751184",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:20:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "천안서부 새마을금고 , 취약계층 위해 천안시복지재단에 1100만원 기탁",
-        "link": "https://www.m-i.kr/news/articleView.html?idxno=2033012",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:18:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "은행은 되고 새마을금고 ·신협은 안 되고…전세보증금 보호 사각지대",
-        "link": "https://www.ajunews.com/view/20261218151335199",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:18:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "[금융계 동향] Sh수협은행·BNK경남은행· 새마을금고",
-        "link": "http://www.iminju.net/news/articleView.html?idxno=174382",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 16:56:00 +0900",
-        "summary": "",
-        "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "강호동 농협 회장, \"농심천심 가치 새기고 농업·농촌 미래 이끌어달라\"",
-        "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69871",
+        "title": "상상인플러스저축 은행 해킹…고객 계좌번호·통장 비밀번호까지 털렸다",
+        "link": "https://www.pennmike.com/news/articleView.html?idxno=134772",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 18:08:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 01:20:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "장애인 고용 외면하는 기업들…흥국생명·SC제일은행 등 기준 미달",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2124510",
+        "title": "[단독] 하나저축 은행 , 실직 채무자에 원금 943만원·이자 870만원…원금...",
+        "link": "https://www.pennmike.com/news/articleView.html?idxno=132297",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:58:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 01:20:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[ 금융 라운지] AI비서 전화 폭증에 … 은행들 AI상담원 앉힌다",
-        "link": "https://n.news.naver.com/mnews/article/009/0005779976?sid=101",
+        "title": "코인베이스는 AI 에이전트에 계좌 여는데…대형 은행 은 접근 막고 사고...",
+        "link": "https://www.wikitree.co.kr/articles/1184547",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:55:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 01:10:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "금감원 포용 금융 시상식…KB국민·신한·부산은행·카카오뱅크 수상",
-        "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269894",
+        "title": "농협 경제지주 농협 몰(NH싱씽몰), 고객 개인정보 유출",
+        "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:48:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 01:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "행원 줄이고 보안 인력 늘리고…변화하는 은행 인력구조",
-        "link": "https://www.ceoscoredaily.com/page/view/2026121816002437710",
+        "title": "농협경제지주 농협몰(NH싱씽몰), 고객 개인정보 유출",
+        "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:40:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 01:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[오늘의 캐피탈] NH 농협 캐피탈·우리 금융 캐피탈",
-        "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47311",
+        "title": "보안 인력 늘린 카드사도 뚫렸다…해킹 확산에 방어체계 비상등",
+        "link": "https://n.news.naver.com/mnews/article/629/0000563378?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:24:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 00:01:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "교보생명, 퇴직연금 평가 보험업계 1위…NH 농협 생명, 서울시장 표창",
-        "link": "https://sateconomy.co.kr/news/view/1065600854315610",
+        "title": "우리은행·SC제일은행 정보 유출… 금융 당국 보안 전수점검 실효성 도마",
+        "link": "https://sateconomy.co.kr/news/view/1065621080425932",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:20:00 +0900",
+        "pubDate": "Fri, 18 Dec 2026 22:54:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "강원 농협 , 유상범 국회의원 초청 농정간담회 개최",
-        "link": "https://n.news.naver.com/mnews/article/001/0016508230?sid=101",
+        "title": "농협 은행, 대학생봉사단 N돌핀 15기 모집…내년 1월 3일까지 지원",
+        "link": "http://www.bizwnews.com/news/articleView.html?idxno=155369",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:18:00 +0900",
+        "pubDate": "Fri, 18 Dec 2026 20:58:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "원화예수금 126조원 늘었지만 요구불예금은 뒷걸음…조달비용 과제",
-        "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261218010007801",
+        "title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+        "link": "https://n.news.naver.com/mnews/article/052/0002448984?sid=104",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 18:08:00 +0900",
-        "summary": "",
+        "pubDate": "Sat, 19 Dec 2026 01:38:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "일본, 기준금리 1.25→1.5% 인상…미국·유럽 이어 글로벌 긴축 가속",
+        "link": "https://n.news.naver.com/mnews/article/353/0000057695?sid=102",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 01:00:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+          "word": "Terminal Rate",
+          "meaning": "기준금리 인상 사이클의 최종 수준에 대한 시장 기대"
         }
+      },
+      {
+        "title": "[취재수첩] 금융 소비자 울리는 기습적 '대출 절벽'",
+        "link": "https://n.news.naver.com/mnews/article/015/0005367556?sid=110",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 00:32:00 +0900",
+        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
+        "term": null
       }
     ]
   }
