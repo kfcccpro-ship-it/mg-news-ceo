@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:35:58.903Z",
+  "updatedAt": "2026-12-19T20:55:18.537Z",
   "headline": "MG신용정보, 공인전자문서센터 지정… 새마을금고 디지털화 속도 낸다 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
@@ -38,26 +38,34 @@
     ],
     "otherFinance": [
       {
+        "title": "\"60만전자\" vs \"23만전자\"…SK하닉도 105만~380만원, 증권가 전망 '극과 ...",
+        "link": "https://n.news.naver.com/mnews/article/014/0005621717?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sun, 20 Dec 2026 05:01:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "보이스피싱 당했다면 카드사 한 곳에만 신고…보유 카드 일괄 정지",
+        "link": "https://n.news.naver.com/mnews/article/029/0003065298?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sun, 20 Dec 2026 05:00:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "AI 해킹, 은행 내부 연결 통로까지 노렸다…보안 점검 확대 필요",
+        "link": "https://www.g-enews.com/view.php?ud=202612181556474173cd0bfacc1c_1",
+        "source": "네이버뉴스",
+        "pubDate": "Sun, 20 Dec 2026 05:00:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
         "title": "부산은행, 금감원 포용 금융 평가 2관왕…서민 금융 ·소상공인 지원 성과...",
         "link": "https://www.pennmike.com/news/articleView.html?idxno=134797",
         "source": "네이버뉴스",
         "pubDate": "Sun, 20 Dec 2026 00:06:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "부산 은행 , 금감원 포용 금융 평가 2관왕…서민 금융 ·소상공인 지원 성과...",
-        "link": "https://www.pennmike.com/news/articleView.html?idxno=134797",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 00:06:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
-        "link": "https://www.theguru.co.kr/news/article.html?no=111141",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 00:02:00 +0900",
         "summary": "",
         "term": null
       },
@@ -92,23 +100,23 @@
         "pubDate": "Sat, 19 Dec 2026 17:52:00 +0900",
         "summary": "",
         "term": null
-      },
-      {
-        "title": "10월엔 막아냈던 우리, 두 달 만에 뚫려···4대 시중은행 모두 해킹 피...",
-        "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262510",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 17:30:00 +0900",
-        "summary": "",
-        "term": null
       }
     ],
     "macro": [
       {
-        "title": "[김남현의 채권썰] 산타랠리 경계감 속 경방·PCE물가·국발계 주목",
-        "link": "https://www.etoday.co.kr/news/view/2663000",
+        "title": "日, 31년 만에 최고금리…엔화 반등 신호탄 될까",
+        "link": "https://n.news.naver.com/mnews/article/029/0003065301?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 23:58:00 +0900",
-        "summary": "",
+        "pubDate": "Sun, 20 Dec 2026 05:41:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "올해 2% 뛴 전세대출 금리 더 오른다…5억 차주 월 이자 80만원 증가",
+        "link": "https://www.g-enews.com/view.php?ud=202612171514318608cd0bfacc1c_1",
+        "source": "네이버뉴스",
+        "pubDate": "Sun, 20 Dec 2026 05:02:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
