@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:38:42.336Z",
+  "updatedAt": "2026-12-19T04:04:18.583Z",
   "headline": "MG신용정보, 과기정통부 공인전자문서센터 지정… 금고 문서 서비스 추진 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
@@ -8,14 +8,6 @@
         "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118095",
         "source": "네이버뉴스",
         "pubDate": "Sat, 19 Dec 2026 00:40:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "BNK 금융 , 김태한 경남은행장 재신임…통합 논의 속 지역금고 수성 과제",
-        "link": "https://sateconomy.co.kr/news/view/1065623621028848",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 23:46:00 +0900",
         "summary": "",
         "term": null
       },
@@ -34,136 +26,115 @@
         "pubDate": "Fri, 18 Dec 2026 20:02:00 +0900",
         "summary": "새마을금고의 수신·여신 운영 흐름과 연결해서 볼 수 있는 기사입니다.",
         "term": null
-      },
-      {
-        "title": "MG신용정보, 공인전자문서센터 지정받아… 새마을금고 디지털 전환 속도",
-        "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216845",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 19:42:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "MG신용정보, 새마을금고 종이문서 보관 부담 낮춘다…전자화 추진",
-        "link": "http://www.sisacast.kr/news/articleView.html?idxno=103405",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 18:20:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "천안시복지재단, 천안서부 새마을금고 ·천안측량협회서 후원금 총 1,400만...",
-        "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520667",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 18:16:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "[오늘 뭐했니?] 새마을금고 중앙회",
-        "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47315",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 18 Dec 2026 17:38:00 +0900",
-        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
-        "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "상호금융 예금 '절세 막차'… 내년엔 은행보다 이자 적을 수도",
-        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003747",
+        "title": "[2026결산/카드] 수수료·고금리 이중고…결제 주도권 사수 총력전",
+        "link": "https://n.news.naver.com/mnews/article/138/0002252692?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:30:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "600만부 찍어도 품귀…은행 달력의 이유 있는 인기",
+        "link": "https://www.newsway.co.kr/news/view?ud=2026121814191273843",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 12:56:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "600만부 찍어도 품귀… 은행 달력의 이유 있는 인기",
+        "link": "https://www.newsway.co.kr/news/view?ud=2026121814191273843",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 12:56:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "OK저축 은행 러셀·GS칼텍스 실바, 프로배구 2라운드 MVP 선정",
+        "link": "https://m.sports.naver.com/volleyball/article/001/0016509029",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 12:54:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "중소기업 대출 연체율 4년 새 3.5배 급등…지방 은행 건전성 '경고등'",
+        "link": "https://www.seoulfn.com/news/articleView.html?idxno=646261",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 12:43:00 +0900",
         "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
         "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+          "word": "Delinquency",
+          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
         }
       },
       {
-        "title": "美 스타트업 '골수 은행 ' 추진…절박한 기다림 줄어들까[월드콘]",
-        "link": "https://n.news.naver.com/mnews/article/008/0005457567?sid=104",
+        "title": "강원 농협 , 유상범 의원 초청 농축협 농정간담회 개최",
+        "link": "https://n.news.naver.com/mnews/article/421/0009354256?sid=102",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:30:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 12:22:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "상호 금융 예금 '절세 막차'… 내년엔 은행 보다 이자 적을 수도",
-        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003747",
+        "title": "[오경이 뽑은 은행 10대 이슈] 포용 금융 속 '역대급 실적'…AI해킹·세대...",
+        "link": "https://www.startuptoday.co.kr/news/articleView.html?idxno=822420",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:30:00 +0900",
-        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
-        "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
-        }
-      },
-      {
-        "title": "[2026 금융 결산서③] 수익성 둔화·규제 강화…보험산업 재편 본격화",
-        "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895982",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:16:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 11:00:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "은행 달력만 탐나나요?…‘개미’ 취향 저격한 삼성운용 ETF 달력",
-        "link": "https://www.kukinews.com/article/view/kuk202612170044?mtm_campaign=naver",
+        "title": "신입사원 부모까지 챙긴 농협 … ‘농심천심’ 조직문화로",
+        "link": "https://n.news.naver.com/mnews/article/020/0003770995?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:02:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "은행 은 수탁, 수탁사는 OTC…‘나 홀로 규제’ 묶인 토종 거래소",
-        "link": "https://www.kukinews.com/article/view/kuk202612180143?mtm_campaign=naver",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:02:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "트래블카드, 해외여행 넘어 생활비 결제시장 확장…카드사 ‘일상 속 지...",
-        "link": "https://www.g-enews.com/view.php?ud=202612171448568106a6e8311f64_1",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 05:00:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "농협 경제지주 농협 몰(NH싱씽몰), 고객 개인정보 유출",
-        "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 01:04:00 +0900",
+        "pubDate": "Sat, 19 Dec 2026 10:56:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "[주간증시전망] 외국인 7.9조 매도에도 5000선 지킨 코스피…美 PCE 물가...",
-        "link": "https://www.etoday.co.kr/news/view/2662881",
+        "title": "“금리만 결정하는 줄 알았는데요”…한은, 사상 초유 파업 돌입하면 무...",
+        "link": "https://n.news.naver.com/mnews/article/016/0002739246?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 06:02:00 +0900",
-        "summary": "",
+        "pubDate": "Sat, 19 Dec 2026 13:03:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "주담대 3억 제한·고위험 대출 자본규제까지…내년 대출 문턱 여전",
-        "link": "https://n.news.naver.com/mnews/article/079/0004221962?sid=101",
+        "title": "글로벌 긴축시대 왔다…내년도 줄줄이 금리인상 전망",
+        "link": "https://n.news.naver.com/mnews/article/374/0000550325?sid=104",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 05:02:00 +0900",
-        "summary": "",
+        "pubDate": "Sat, 19 Dec 2026 12:40:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "term": {
+          "word": "Terminal Rate",
+          "meaning": "기준금리 인상 사이클의 최종 수준에 대한 시장 기대"
+        }
+      },
+      {
+        "title": "[돈MORE]싼 금리 찾아 변동형 했더니…고정형보다 비싸진 주담대",
+        "link": "https://n.news.naver.com/mnews/article/648/0000053654?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 12:00:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       },
       {
-        "title": "[취재수첩] 금융 소비자 울리는 기습적 '대출 절벽'",
-        "link": "https://n.news.naver.com/mnews/article/015/0005367556?sid=110",
+        "title": "[마켓+] 디지털화폐 엇갈린 행보···예금토큰 '순항'·스테이블코인 '...",
+        "link": "https://www.seoulfn.com/news/articleView.html?idxno=646249",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 00:32:00 +0900",
-        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
-        "term": null
+        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "Deposit Beta",
+          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+        }
       }
     ]
   }
