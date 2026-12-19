@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:34:00.203Z",
+  "updatedAt": "2026-12-19T16:35:58.903Z",
   "headline": "MG신용정보, 공인전자문서센터 지정… 새마을금고 디지털화 속도 낸다 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
@@ -38,29 +38,34 @@
     ],
     "otherFinance": [
       {
-        "title": "은행 권, 청년 창업 생태계 키운다…아이디어 발굴부터 해외 진출까지",
-        "link": "https://www.ekn.kr/web/view.php?key=20261219021075567",
+        "title": "부산은행, 금감원 포용 금융 평가 2관왕…서민 금융 ·소상공인 지원 성과...",
+        "link": "https://www.pennmike.com/news/articleView.html?idxno=134797",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 20:30:00 +0900",
+        "pubDate": "Sun, 20 Dec 2026 00:06:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "BIS \"중앙 은행 독립성은 통화정책 보호 장치\"…한은 이전 논란 원칙 회신",
-        "link": "https://www.gokorea.kr/news/articleView.html?idxno=889855",
+        "title": "부산 은행 , 금감원 포용 금융 평가 2관왕…서민 금융 ·소상공인 지원 성과...",
+        "link": "https://www.pennmike.com/news/articleView.html?idxno=134797",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 20:12:00 +0900",
+        "pubDate": "Sun, 20 Dec 2026 00:06:00 +0900",
         "summary": "",
-        "term": {
-          "word": "CET1",
-          "meaning": "손실흡수력을 보여주는 대표적인 자본적정성 지표"
-        }
+        "term": null
       },
       {
-        "title": "[현장에서] 한국 은행 은 뭐 하는 곳인가",
-        "link": "https://n.news.naver.com/mnews/article/018/0006428052?sid=101",
+        "title": "연말 산타랠리 끝내 안 오나…증권가 \"산타는 저점에서 출발\"",
+        "link": "https://www.theguru.co.kr/news/article.html?no=111141",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 20:05:00 +0900",
+        "pubDate": "Sun, 20 Dec 2026 00:02:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "한국은행 이전 반발에 부산일보 \"수도권 기득권 지키려는 모습\"",
+        "link": "https://n.news.naver.com/mnews/article/006/0000139343?sid=102",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 20:36:00 +0900",
         "summary": "",
         "term": null
       },
@@ -95,30 +100,22 @@
         "pubDate": "Sat, 19 Dec 2026 17:30:00 +0900",
         "summary": "",
         "term": null
-      },
-      {
-        "title": "[은행] 하나은행, 자동차 협력업체에 4000억원 규모 금융 지원…NH 농협 캐...",
-        "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2421932",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 17:06:00 +0900",
-        "summary": "",
-        "term": null
       }
     ],
     "macro": [
+      {
+        "title": "[김남현의 채권썰] 산타랠리 경계감 속 경방·PCE물가·국발계 주목",
+        "link": "https://www.etoday.co.kr/news/view/2663000",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 19 Dec 2026 23:58:00 +0900",
+        "summary": "",
+        "term": null
+      },
       {
         "title": "“고정할 걸 그랬나”…변동금리 차주 ‘이자 부담’ 직격타",
         "link": "https://www.ekn.kr/web/view.php?key=20261219028585594",
         "source": "네이버뉴스",
         "pubDate": "Sat, 19 Dec 2026 20:00:00 +0900",
-        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
-        "term": null
-      },
-      {
-        "title": "[돈MORE]싼 금리 찾아 변동형 했더니…고정형보다 비싸진 주담대",
-        "link": "https://n.news.naver.com/mnews/article/648/0000053654?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 19 Dec 2026 12:00:00 +0900",
         "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": null
       }
