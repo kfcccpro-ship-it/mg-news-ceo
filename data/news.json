@@ -1,22 +1,30 @@
 {
-  "updatedAt": "2026-12-20T16:54:34.911Z",
-  "headline": "병영 새마을금고 , 우수 성과 '생명대첩' 종합 1위 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-20T21:09:14.513Z",
+  "headline": "[사설] 농업계마저도 반대하는 ‘ 농협 중앙회 지방 이전’ 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
+      {
+        "title": "[사설] 농업계마저도 반대하는 ‘ 농협 중앙회 지방 이전’",
+        "link": "https://n.news.naver.com/mnews/article/662/0000111095?sid=110",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 21 Dec 2026 05:02:00 +0900",
+        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "영화관도 운영한다…은행 다 떠난 시골 ‘버팀목’ 된 새마을금고",
+        "link": "https://n.news.naver.com/mnews/article/025/0003573967?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 21 Dec 2026 05:00:00 +0900",
+        "summary": "",
+        "term": null
+      },
       {
         "title": "병영 새마을금고 , 우수 성과 '생명대첩' 종합 1위",
         "link": "https://www.ulsanpress.net/news/articleView.html?idxno=589399",
         "source": "네이버뉴스",
         "pubDate": "Sun, 20 Dec 2026 21:42:00 +0900",
         "summary": "",
-        "term": null
-      },
-      {
-        "title": "무안군의회, 농협 중앙회 등 무안 이전 촉구",
-        "link": "https://mpmbc.co.kr/NewsArticle/1551070",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 21:14:00 +0900",
-        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
         "term": null
       },
       {
@@ -46,116 +54,92 @@
     ],
     "otherFinance": [
       {
-        "title": "우리투자증권, 우리 금융 기업 금융 의 새 성장축으로",
-        "link": "https://www.press9.kr/news/articleView.html?idxno=90553",
+        "title": "조희대 탄핵심판 본격화·한국 은행 운명은 … 이번주(21~25일) 주요 일정",
+        "link": "http://www.queen.co.kr/news/articleView.html?idxno=468224",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:42:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:06:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "새해 은행 대출 숨통 트일 듯… 올해 한도 남고 내년 재설정",
-        "link": "https://n.news.naver.com/mnews/article/020/0003771134?sid=101",
+        "title": "5대 은행 정기예금 70%가 기업 돈…반도체 호황에 달라진 판도",
+        "link": "https://n.news.naver.com/mnews/article/001/0016510287?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:31:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:05:00 +0900",
         "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
-        "term": null
+        "term": {
+          "word": "Deposit Beta",
+          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+        }
       },
       {
-        "title": "[천자칼럼] 중앙 은행 의 주소",
-        "link": "https://n.news.naver.com/mnews/article/015/0005367849?sid=110",
+        "title": "[리더가 사는 곳] 연임 시험대 오른 이찬우 농협금융 회장… 실적·주거...",
+        "link": "https://m.skyedaily.com/news_view.html?ID=316110",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:30:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "소비자보호 평가, 보험사 12곳 '보통' 이상… 은행·증권과 대조",
-        "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94458",
+        "title": "[브랜드평판] 현대캐피탈, 캐피탈 12월 1위... NH 농협 캐피탈, 하나캐피탈...",
+        "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57682",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:02:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "NH투자증권, IB 경쟁력 앞세워 은행계 첫 IMA 진출 [대형 증권사 탄생 1...",
-        "link": "https://www.fntimes.com/html/view.php?ud=20261218222437200dd55077bc2_18",
+        "title": "[브랜드평판] 현대캐피탈, 캐피탈 12월 1위... NH농협캐피탈, 하나캐피탈...",
+        "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57682",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:02:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "[ 금융 ] iM뱅크, 한국산업기술기획평가원 주거래은행 협약…NH 농협 은행,...",
-        "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2418863",
+        "title": "[리더가 사는 곳] 연임 시험대 오른 이찬우 농협 금융 회장… 실적·주거...",
+        "link": "https://m.skyedaily.com/news_view.html?ID=316110",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 22:34:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:04:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "부산연제경찰서, 보이스피싱 2억 원 회수에 기여한 농협 직원에 감사장...",
-        "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891373",
+        "title": "금감원 現임원 참여 논란에도… 농협 , 차기회장후보 면접 진행",
+        "link": "https://n.news.naver.com/mnews/article/022/0004184538?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 22:16:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:02:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "농협금융 회장 후보 23일 면접…농협은행장 선출도 임박",
-        "link": "https://n.news.naver.com/mnews/article/468/0001288948?sid=101",
+        "title": "‘이중 담보’ 사태에 대부업체 자금난… 저축銀·여신협회에 대출 협조...",
+        "link": "https://n.news.naver.com/mnews/article/366/0001212878?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 21:07:00 +0900",
-        "summary": "",
+        "pubDate": "Mon, 21 Dec 2026 06:02:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "오픈AI 칩 담보 대출, 만기 5년→3년 단축 요구…6,000억 달러 투자 자금...",
-        "link": "https://www.wikitree.co.kr/articles/1184881",
+        "title": "[기획시리즈] 수주 1조달러 시대…해외건설, 전문건설 보호장치 마련해...",
+        "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53297",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 01:38:00 +0900",
+        "pubDate": "Mon, 21 Dec 2026 06:06:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "해진공·산은, 인천신항 자동화 터미널에 3,900억 원 자금 조달",
-        "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324167",
+        "title": "[메가이슈] 고금리에 회사채 시장 '한파'…신용등급 낮은 기업 자금조달...",
+        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065590221957064",
         "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:48:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "'공개 저격' 왜 사령탑은 분노했나…\"경기 내내 그런 표정 안 돼, 자존심...",
-        "link": "https://m.sports.naver.com/volleyball/article/076/0004476833",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:44:00 +0900",
-        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
+        "pubDate": "Mon, 21 Dec 2026 06:06:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
         "term": {
           "word": "LCR",
           "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
         }
-      },
-      {
-        "title": "“물가잡기 급하다”… 美-유럽-日 ‘긴축의 시대’",
-        "link": "https://n.news.naver.com/mnews/article/020/0003771127?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Mon, 21 Dec 2026 00:31:00 +0900",
-        "summary": "",
-        "term": {
-          "word": "Terminal Rate",
-          "meaning": "기준금리 인상 사이클의 최종 수준에 대한 시장 기대"
-        }
-      },
-      {
-        "title": "한국 소기업소상공인연합회 경기도 광주시지회, 역량강화교육 및 정기총...",
-        "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339776",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 20 Dec 2026 09:16:00 +0900",
-        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
-        "term": null
       }
     ]
   }
