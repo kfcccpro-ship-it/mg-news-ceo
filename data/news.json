@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-25T01:05:51.664Z",
-  "headline": "대구 달성군, 2차 공공기관 이전 유치전 본격화… 새마을금고 중앙회 등 ... 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-25T09:55:49.475Z",
+  "headline": "[인사] 농협 중앙회·NH 농협 은행· 농협 경제지주 충북본부 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
+      {
+        "title": "[인사] 농협 중앙회·NH 농협 은행· 농협 경제지주 충북본부",
+        "link": "http://www.4th.kr/news/articleView.html?idxno=2124950",
+        "source": "네이버뉴스",
+        "pubDate": "Fri, 25 Dec 2026 16:06:00 +0900",
+        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
+        "term": null
+      },
       {
         "title": "대구 달성군, 2차 공공기관 이전 유치전 본격화… 새마을금고 중앙회 등 ...",
         "link": "https://www.hidomin.com/news/articleView.html?idxno=735317",
@@ -14,68 +22,52 @@
     ],
     "otherFinance": [
       {
-        "title": "신한 은행 , 발달장애인 음악단 'SOL레미오' 크리스마스 콘서트 열어",
-        "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331378",
+        "title": "우리 은행 베트남서 10억3680만원 금융 사고",
+        "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000098241",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 10:02:00 +0900",
+        "pubDate": "Fri, 25 Dec 2026 18:50:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "신한 은행 , '신한 SOL레미오 크리스마스 콘서트' 개최...포용문화 확산",
-        "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277733",
+        "title": "[기고] 농협 의 미래를 결정하는 자리에 농업인의 마음을 먼저 놓아 주십...",
+        "link": "https://www.newstnt.com/news/articleView.html?idxno=735891",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 10:00:00 +0900",
+        "pubDate": "Fri, 25 Dec 2026 17:56:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "IBK기업 은행 , 네팔 어린이 겨울나기 지원…구호성금 2000만원 전달",
-        "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331377",
+        "title": "\"은행·증권 시너지 높이고 AI·보안 강화\"",
+        "link": "https://n.news.naver.com/mnews/article/009/0005782794?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 09:58:00 +0900",
+        "pubDate": "Fri, 25 Dec 2026 17:16:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "AI 해킹 4개월 새 91배 폭증…韓 은행 노린 '아르텍스' 공포",
-        "link": "https://n.news.naver.com/mnews/article/018/0006430870?sid=105",
+        "title": "5대 은행장 인선 마무리…내년 경영 과제는",
+        "link": "https://n.news.naver.com/mnews/article/011/0004696591?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 09:55:00 +0900",
+        "pubDate": "Fri, 25 Dec 2026 16:01:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "한은· 농협 이어 교직원공제회도 반기···거세지는 지방이전 후폭풍",
-        "link": "https://n.news.naver.com/mnews/article/050/0000114922?sid=101",
+        "title": "농협·수협 등 4개 협동조합 지방 이전 반발 확산…예보 노조도 철회 요...",
+        "link": "https://www.econovill.com/news/articleView.html?idxno=762259",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 09:41:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "농협금융 , 차기 회장에 이세훈 내정…이해충돌 우려·취업심사 관건",
-        "link": "https://www.thepublic.kr/news/articleView.html?idxno=333192",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 09:22:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "농협·수협 등 협동조합 노조 공동 대응…예보 노조도 지방이전 철회 촉...",
-        "link": "https://www.gokorea.kr/news/articleView.html?idxno=890526",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 07:44:00 +0900",
+        "pubDate": "Fri, 25 Dec 2026 11:20:00 +0900",
         "summary": "",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "한은은 세종, 금감원은 서울…쪼개지는 금융 지도",
-        "link": "https://n.news.naver.com/mnews/article/243/0000107590?sid=101",
+        "title": "[올댓차이나] 中 증시, 미국 반도체 수출통제 우려에 반락…창업판 2.18...",
+        "link": "https://n.news.naver.com/mnews/article/003/0014406961?sid=104",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 25 Dec 2026 07:01:00 +0900",
+        "pubDate": "Fri, 25 Dec 2026 18:51:00 +0900",
         "summary": "",
         "term": null
       }
