@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2026-12-27T12:44:33.000Z",
-  "headline": "대구 달성군, 새마을금고 중앙회 등 이전 공공기관 4곳 유치 본격화 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2026-12-27T19:27:10.017Z",
+  "headline": "중앙 새마을금고 속초시에 이웃돕기 성금 기탁 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
+      {
+        "title": "중앙 새마을금고 속초시에 이웃돕기 성금 기탁",
+        "link": "https://n.news.naver.com/mnews/article/654/0000219238?sid=102",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 28 Dec 2026 00:07:00 +0900",
+        "summary": "",
+        "term": null
+      },
       {
         "title": "대구 달성군, 새마을금고 중앙회 등 이전 공공기관 4곳 유치 본격화",
         "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127279",
@@ -26,82 +34,72 @@
         "pubDate": "Sun, 27 Dec 2026 17:46:00 +0900",
         "summary": "",
         "term": null
-      },
-      {
-        "title": "달성군, 새마을금고 중앙회 등 공공기관 4곳 유치 총력",
-        "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569540",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 15:54:00 +0900",
-        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
-        "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "이언주 “한국은행 이전, 강제할 수 없는 노릇",
-        "link": "https://n.news.naver.com/mnews/article/021/0002842789?sid=100",
+        "title": "리플, 연방 신탁 은행 인가 받았지만 XRP는 0.803달러…1달러 되찾지 못했...",
+        "link": "https://www.wikitree.co.kr/articles/1186796",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 21:43:00 +0900",
+        "pubDate": "Mon, 28 Dec 2026 01:10:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "이언주 “한국 은행 이전, 강제할 수 없는 노릇",
-        "link": "https://n.news.naver.com/mnews/article/021/0002842789?sid=100",
+        "title": "3년간 ‘보험료 반값’에… 1·2세대 실손 가입자, 5세대로 갈아타기 급...",
+        "link": "https://n.news.naver.com/mnews/article/023/0004017786?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 21:43:00 +0900",
+        "pubDate": "Mon, 28 Dec 2026 00:33:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "저축인 줄 알았는데 종신보험…생명보험 불완전판매 여전",
-        "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56444",
+        "title": "은행도 양극화… 지방은행 부실채권 비율 시중은행의 3배",
+        "link": "https://n.news.naver.com/mnews/article/023/0004017783?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 21:18:00 +0900",
+        "pubDate": "Mon, 28 Dec 2026 00:32:00 +0900",
+        "summary": "",
+        "term": {
+          "word": "Delinquency",
+          "meaning": "연체 흐름을 통해 자산건전성 악화 가능성을 읽는 지표"
+        }
+      },
+      {
+        "title": "[경제계 인사]KB국민은행 外",
+        "link": "https://n.news.naver.com/mnews/article/020/0003772730?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Mon, 28 Dec 2026 00:32:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "농협 은행 경기본부, 경기신용보증재단에 40억원 추가 출연",
-        "link": "https://n.news.naver.com/mnews/article/662/0000111445?sid=102",
+        "title": "5대 은행 영업점 37곳 통폐합… 대면 금융 접근성 우려",
+        "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94610",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 20:05:00 +0900",
+        "pubDate": "Mon, 28 Dec 2026 00:02:00 +0900",
         "summary": "",
         "term": null
       },
       {
-        "title": "\"세입자 연락처도 모른다고?\" 은행원 눈썰미로 보이스피싱 2700만원 막았...",
-        "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095665",
+        "title": "\"새해 대출 문 다시 열리나\"…5대 은행, 가계대출 영업 재개 셈법",
+        "link": "https://n.news.naver.com/mnews/article/629/0000565550?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 16:44:00 +0900",
-        "summary": "",
+        "pubDate": "Mon, 28 Dec 2026 00:01:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
         "term": null
       }
     ],
     "macro": [
       {
-        "title": "영주시의회, 풍기인삼 홍콩 수출 확대 지원",
-        "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569620",
+        "title": "韓銀 \"물가 오름세\"… 내년 상반기도 긴축",
+        "link": "https://n.news.naver.com/mnews/article/008/0005460584?sid=101",
         "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 21:24:00 +0900",
+        "pubDate": "Mon, 28 Dec 2026 03:05:00 +0900",
         "summary": "",
-        "term": null
-      },
-      {
-        "title": "[단독] JB 금융 , 해외법인 제재 공시 누락…금감원 작성기준엔 ‘반드시...",
-        "link": "https://sateconomy.co.kr/news/view/1065613321055122",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 20:50:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "회사 대출금으로 개인 빚 갚은 50대…징역 2년6개월 선고",
-        "link": "https://n.news.naver.com/mnews/article/119/0003170961?sid=102",
-        "source": "네이버뉴스",
-        "pubDate": "Sun, 27 Dec 2026 15:23:00 +0900",
-        "summary": "",
-        "term": null
+        "term": {
+          "word": "Terminal Rate",
+          "meaning": "기준금리 인상 사이클의 최종 수준에 대한 시장 기대"
+        }
       }
     ]
   }
