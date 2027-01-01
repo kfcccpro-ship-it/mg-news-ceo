@@ -1,8 +1,16 @@
 {
-  "updatedAt": "2027-01-01T14:35:32.830Z",
-  "headline": "강호동 농협 중앙회장, 지역 농협 경영위기 '사즉생' 주문 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
+  "updatedAt": "2027-01-01T21:35:42.495Z",
+  "headline": "[ 금융 Pick] KB국민 은행 ·수협중앙회, 제주 기름 유출 피해 복구 지원 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
+      {
+        "title": "[ 금융 Pick] KB국민 은행 ·수협중앙회, 제주 기름 유출 피해 복구 지원",
+        "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213931",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:00:00 +0900",
+        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
+        "term": null
+      },
       {
         "title": "강호동 농협 중앙회장, 지역 농협 경영위기 '사즉생' 주문",
         "link": "https://www.bzeronews.com/news/articleView.html?idxno=827594",
@@ -44,22 +52,6 @@
         "term": null
       },
       {
-        "title": "[신년사] 강호동 농협 중앙회장, 전국 조합장에 '사즉생' 당부…역대 최...",
-        "link": "https://www.ppss.kr/news/articleView.html?idxno=329586",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 17:10:00 +0900",
-        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
-        "term": null
-      },
-      {
-        "title": "[신년사] 강호동 농협 중앙회장, '일립만배'로 농업소득 증대·지역 농협 ...",
-        "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47678",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 16:18:00 +0900",
-        "summary": "새마을금고 조직 운영과 향후 대응 방향을 볼 때 참고할 만한 기사입니다.",
-        "term": null
-      },
-      {
         "title": "새마을금고 , 출자 1년 미만 회원도 주담대 허용… 연초 가계대출 숨통",
         "link": "https://n.news.naver.com/mnews/article/022/0004187518?sid=101",
         "source": "네이버뉴스",
@@ -70,68 +62,100 @@
     ],
     "otherFinance": [
       {
+        "title": "\"생활비 넣어두면 연 7%\"… 은행권 고금리 상품 잇따라",
+        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004560",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:30:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "\"생활비 넣어두면 연 7%\"… 은행 권 고금리 상품 잇따라",
+        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000004560",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:30:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "예, 한국 은행 은 '세종'에 잘 어울립니다[박세열 칼럼]",
+        "link": "https://n.news.naver.com/mnews/article/002/0002473043?sid=100",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:11:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "5대 은행 순익 17조원 눈앞…성과급 인상 기대감 ‘쑥’",
+        "link": "https://www.kukinews.com/article/view/kuk202612310144?mtm_campaign=naver",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:02:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "NH 농협 은행, 정부 비상대비 평가 최우수기관…대통령 표창",
+        "link": "https://www.seoultimes.news/news/article.html?no=2000104270",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:00:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "“중앙 은행 이 금융 사기 피해 보상?”...인도의 파격적 ‘구제 실험’",
+        "link": "https://n.news.naver.com/mnews/article/025/0003576777?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:00:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "은행권 대출 문턱 낮춘다",
+        "link": "https://n.news.naver.com/mnews/article/023/0004018839?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 00:45:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
         "title": "여수원예 농협 서교지점 개점…지역사회 동반성장 기반 다진다",
         "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73278",
         "source": "네이버뉴스",
         "pubDate": "Fri, 01 Jan 2027 23:20:00 +0900",
         "summary": "",
         "term": null
-      },
-      {
-        "title": "대촌 농협 , 지역사회 나눔문화 확산 '앞장'",
-        "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73279",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 23:20:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "비 미얀마 공연 후원 은행 설립자, 캐나다 제재 명단 올라",
-        "link": "http://www.stoo.com/article.php?aid=110658757137",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 22:10:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "강호동 농협 회장 “농업인 땀이 정당한 소득으로”…2027년 경영 방향 제...",
-        "link": "https://n.news.naver.com/mnews/article/022/0004187542?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 21:47:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "유럽중앙 은행 , 물가 잡지 못한 채 새해 맞아…3월 추가 금리 인상 가능...",
-        "link": "https://www.jemin.com/news/articleView.html?idxno=856799",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 21:12:00 +0900",
-        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
-        "term": null
-      },
-      {
-        "title": "기업 은행 ·산업 은행 ·서금원, 금융 취약계층 지원에 상생 금융 협력",
-        "link": "https://www.cnbnews.com/news/articleView.html?idxno=1031063",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 20:12:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "[디깅노트] 은행 성과급 경쟁…계산서에 빠진 것들",
-        "link": "https://n.news.naver.com/mnews/article/293/0000095714?sid=110",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 16:00:00 +0900",
-        "summary": "",
-        "term": null
       }
     ],
     "macro": [
       {
-        "title": "[김윤호 칼럼] 이재명 신년사 양극화 대전환… 2027 신년사 수출 1조 달...",
-        "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089651",
+        "title": "[분석] 미국 금리 5.2%인데 내 대출은…3억원 새로 빌리면 1년 전보다 월...",
+        "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99601",
         "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 20:24:00 +0900",
+        "pubDate": "Sat, 02 Jan 2027 06:24:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "대출 숨통 트인다지만 '문턱'도 여전…새해 대출 셈법은",
+        "link": "https://n.news.naver.com/mnews/article/003/0014419848?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 06:00:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "5대 금융 회장 새해 화두 '고객 보호'…해킹·고금리에 '안전판'",
+        "link": "https://n.news.naver.com/mnews/article/421/0009377134?sid=101",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 05:00:00 +0900",
+        "summary": "금리 환경 변화가 금융권 전반에 미치는 영향을 함께 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "성과급으로 연봉 뛰어도, 주택담보대출 기준은 평균소득 적용",
+        "link": "https://n.news.naver.com/mnews/article/353/0000057861?sid=102",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 01:58:00 +0900",
         "summary": "",
         "term": null
       }
