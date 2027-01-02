@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:01:07.404Z",
+  "updatedAt": "2027-01-02T13:07:04.073Z",
   "headline": "새마을금고 , 출자 1년 미만 회원에 주담대 재개 등 새마을금고 관련 이슈를 우선 확인할 필요가 있습니다.",
   "categories": {
     "mg": [
@@ -18,85 +18,102 @@
         "pubDate": "Fri, 01 Jan 2027 19:18:00 +0900",
         "summary": "",
         "term": null
-      },
-      {
-        "title": "새마을금고 , 출자 1년 안 된 회원에 다시 주담대 내준다",
-        "link": "https://n.news.naver.com/mnews/article/015/0005372312?sid=101",
-        "source": "네이버뉴스",
-        "pubDate": "Fri, 01 Jan 2027 19:13:00 +0900",
-        "summary": "",
-        "term": null
       }
     ],
     "otherFinance": [
       {
-        "title": "\"이란발 고유가 장기화하면 기업 이익까지 훼손\" - 하나증권",
-        "link": "https://www.newspim.com/news/view/20270102000097",
+        "title": "울산 농협 , 상호 금융 대출 8조원 달성",
+        "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73310",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 13:49:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "농협 ·수협, 새해 농어가 소득 증대·경영 정상화 총력",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2125372",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 13:36:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "농협·수협, 새해 농어가 소득 증대·경영 정상화 총력",
-        "link": "http://www.4th.kr/news/articleView.html?idxno=2125372",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 13:36:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "충청은행 품은 하나, 충북은행 이어받은 신한…엇갈린 ' 금융 30년'",
-        "link": "https://www.bzeronews.com/news/articleView.html?idxno=827590",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 13:20:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "2027년 새해부터 시중은행 중도상환수수료 줄인상",
-        "link": "https://www.gukjenews.com/news/articleView.html?idxno=3798963",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 13:18:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "정치권 뒤흔든 안동대 학력 논란··· 농협 손보 새 수장도 안동대 나왔...",
-        "link": "https://www.the-today.com/news/articleView.html?idxno=96050",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 11:36:00 +0900",
-        "summary": "",
-        "term": null
-      },
-      {
-        "title": "[고금리 공습/下] '조달비용·건전성' 이중고에···은행권 자금운용 궤...",
-        "link": "https://www.seoulfn.com/news/articleView.html?idxno=647167",
-        "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 11:00:00 +0900",
+        "pubDate": "Sat, 02 Jan 2027 21:36:00 +0900",
         "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "울산농협, 상호 금융 대출 8조원 달성",
+        "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73310",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 21:36:00 +0900",
+        "summary": "타 금융권의 수신·여신 전략 변화를 비교 관점에서 볼 수 있는 기사입니다.",
+        "term": null
+      },
+      {
+        "title": "이란 재공습에 새해 증시 긴장…증권가가 경계한 세 가지",
+        "link": "https://www.newspim.com/news/view/20270102000200",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 21:36:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "'서강대·충청·런던 라인' 실재하나? 금감원, 은행장 선임 과정 특별점...",
+        "link": "https://www.peoplewatch.co.kr/article/view/ppw202701020003",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 17:22:00 +0900",
+        "summary": "",
         "term": {
-          "word": "Deposit Beta",
-          "meaning": "시장금리 변화가 예금금리에 얼마나 빠르게 반영되는지를 보여주는 개념"
+          "word": "LCR",
+          "meaning": "단기 유동성 충격 대응 능력을 보여주는 지표"
         }
       },
       {
-        "title": "주요 은행, 올해 보안예산 1000억대…'실효성 있는 집행' 과제",
-        "link": "https://www.jasm.co.kr/news/view/329730/?sc=Naver",
+        "title": "송옥주, 농협 '추가이자' 과세 논란…손금산입 명문화 추진",
+        "link": "https://www.sejungilbo.com/news/articleView.html?idxno=61838",
         "source": "네이버뉴스",
-        "pubDate": "Sat, 02 Jan 2027 10:00:00 +0900",
+        "pubDate": "Sat, 02 Jan 2027 16:42:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "[은행] NH 농협 은행 대통령 표창…IBK기업은행·한국산업은행 118억원 공...",
+        "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2435936",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 15:46:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "[은행] 우리은행, 미등록 기기 로그인 차단…NH 농협 은행, 청약저축 가입...",
+        "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2435879",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 15:36:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "농협 강호동 회장, 새해 '농업소득 증대·지역 농협 정상화'",
+        "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=319092",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 14:54:00 +0900",
         "summary": "",
         "term": null
       }
     ],
-    "macro": []
+    "macro": [
+      {
+        "title": "강원도, 중소기업에 1,000억 원 특례보증… 대출이자 지원",
+        "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=73303",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 21:58:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "美 이란 재공습에 정부 비상 대응…유가·환율·증시 '트리플 악재' 우려...",
+        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101594",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 21:34:00 +0900",
+        "summary": "",
+        "term": null
+      },
+      {
+        "title": "유행보다 ‘내 취향’…달라진 소비 기준 [무엇이든 물어보세요, 매코미...",
+        "link": "https://n.news.naver.com/mnews/article/024/0000110772?sid=102",
+        "source": "네이버뉴스",
+        "pubDate": "Sat, 02 Jan 2027 21:01:00 +0900",
+        "summary": "경기 흐름 변화가 지역 금융 수요에 미치는 영향을 볼 때 참고할 만합니다.",
+        "term": null
+      }
+    ]
   }
 }
